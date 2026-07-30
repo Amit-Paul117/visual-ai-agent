@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Visual AI Agent</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="app__header">
+      <div class="brand">
+        <span class="brand__icon">◎</span>
+        <div class="brand__text">
+          <h1>Visual AI Agent</h1>
+          <p>Browser Intelligence</p>
+        </div>
+      </div>
+      <div class="status-pill" id="statusPill">
+        <span class="status-dot" id="statusDot"></span>
+        <span id="statusLabel">Idle</span>
+      </div>
+    </header>
+
+    <section class="card current-site" id="currentSiteCard">
+      <div class="card__label">Current Website</div>
+      <div class="site-row">
+        <div class="site-favicon" id="siteFavicon">🌐</div>
+        <div class="site-info">
+          <div class="site-title" id="siteTitle">No active session</div>
+          <div class="site-url" id="siteUrl">Start monitoring to begin tracking</div>
+        </div>
+      </div>
+      <div class="category-badge" id="categoryBadge">
+        <span id="categoryLabel">—</span>
+      </div>
+    </section>
+
+    <section class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-card__value" id="statActivities">0</div>
+        <div class="stat-card__label">Activities</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-card__value" id="statScreenshots">0</div>
+        <div class="stat-card__label">Screenshots</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-card__value" id="statDuration">00:00</div>
+        <div class="stat-card__label">Duration</div>
+      </div>
+    </section>
+
+    <div class="controls">
+      <button class="btn btn--primary" id="startBtn">
+        <span>▶</span> Start Monitoring
+      </button>
+      <button class="btn btn--danger" id="stopBtn" style="display:none;">
+        <span>■</span> Stop Monitoring
+      </button>
+    </div>
+
+    <a class="dashboard-link" href="http://localhost:5000" target="_blank" id="dashboardLink">
+      Open Analytics Dashboard →
+    </a>
+
+    <footer class="app__footer">
+      <span>v1.0.0</span>
+      <span id="connectionStatus" class="connection-status">Checking backend…</span>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
